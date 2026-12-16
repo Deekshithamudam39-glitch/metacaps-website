@@ -1,0 +1,72 @@
+:root {
+  /* Core Brand Palette: White + Dark Navy + Electric Blue */
+  --bg-white: #ffffff;
+  --bg-surface: #f7f9fc;
+  --bg-surface-alt: #eef2f8;
+
+  --navy-950: #060b18;
+  --navy-900: #0a1329;
+  --navy-800: #111f40;
+  --navy-700: #1a2d5a;
+
+  --blue-600: #1a56ff;
+  --blue-700: #1143d6;
+  --blue-500: #3b71ff;
+  --blue-100: #e8efff;
+  --blue-50: #f3f6ff;
+
+  /* Functional Status Colors */
+  --emerald-600: #0f8a4b;
+  --emerald-500: #12a159;
+  --emerald-50: #ecfdf3;
+  --emerald-border: #abefc6;
+
+  --rose-600: #d92d20;
+  --rose-50: #fef3f2;
+  --rose-border: #fecdca;
+
+  /* Ink / Text Hierarchy */
+  --ink-primary: #0a1329;
+  --ink-secondary: #475467;
+  --ink-muted: #667085;
+
+  --ink-on-dark: #ffffff;
+  --ink-on-dark-secondary: #cbd5e1;
+  --ink-on-dark-muted: #94a3b8;
+
+  /* Borders */
+  --border-light: #e2e8f0;
+  --border-light-strong: #cbd5e1;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-dark-strong: rgba(255, 255, 255, 0.22);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii — restrained architectural precision */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(10, 19, 41, 0.05);
+  --shadow-sm: 0 4px 12px rgba(10, 19, 41, 0.06);
+  --shadow-md: 0 12px 32px rgba(10, 19, 41, 0.08);
+  --shadow-lg: 0 24px 48px rgba(6, 11, 24, 0.18);
+
+  /* Layout */
+  --container-max: 1320px;
+  --gutter: clamp(20px, 4vw, 48px);
+
+  /* Z-index */
+  --z-header: 40;
+  --z-backdrop: 90;
+  --z-drawer: 100;
+  --z-skip: 200;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
