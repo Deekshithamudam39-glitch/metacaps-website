@@ -1,0 +1,277 @@
+.cursor-glow { position: fixed; top: -150px; left: -150px; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(34,193,238,.28), transparent 65%); pointer-events: none; z-index: 70; opacity: 0; transition: opacity .3s; }
+
+@media (hover: hover) {
+  :is(.standard-block, .leader-card, .office-card, .service-detail-card, .channel-card, .vm-card, .tech-group-card):hover { background-image: radial-gradient(260px circle at var(--mx) var(--my), rgba(59,113,255,.22), transparent 70%); }
+}
+
+
+
+/* ==========================================
+   META CAPS - PREMIUM UNIVERSAL CARD HOVER
+========================================== */
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ) {
+    transition:
+      transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 350ms ease,
+      border-color 350ms ease,
+      background-color 350ms ease;
+
+    will-change: transform;
+  }
+
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ):hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(37, 99, 235, 0.65);
+
+    box-shadow:
+      0 14px 35px rgba(15, 35, 75, 0.10),
+      0 4px 14px rgba(37, 99, 235, 0.08);
+  }
+
+  /* Smooth image interaction */
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ) img {
+    transition: transform 450ms ease;
+  }
+
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ):hover img {
+    transform: scale(1.035);
+  }
+
+  /* Icon interaction */
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ) svg {
+    transition: transform 350ms ease;
+  }
+
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ):hover svg {
+    transform: scale(1.07);
+  }
+}
+
+/* Keyboard accessibility */
+:is(
+  .standard-block,
+  .leader-card,
+  .office-card,
+  .service-detail-card,
+  .channel-card,
+  .vm-card,
+  .tech-group-card
+):focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ),
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ) img,
+  :is(
+    .standard-block,
+    .leader-card,
+    .office-card,
+    .service-detail-card,
+    .channel-card,
+    .vm-card,
+    .tech-group-card
+  ) svg {
+    transition: none !important;
+  }
+}
+
+
+/* ==========================================
+   META CAPS — PRODUCT ROADMAP HOVER
+========================================== */
+
+.product-showcase-row {
+  position: relative;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  transition:
+    transform 400ms cubic-bezier(.2,.8,.2,1),
+    box-shadow 400ms ease,
+    border-color 400ms ease,
+    background-color 400ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .product-showcase-row:hover {
+    transform: translateY(-6px);
+    border-color: rgba(37,99,235,.3);
+    background-color: rgba(37,99,235,.025);
+    box-shadow:
+      0 18px 45px rgba(15,35,75,.09),
+      0 5px 18px rgba(37,99,235,.07);
+  }
+
+  .product-showcase-row .product-preview-frame {
+    transition: transform 400ms ease, box-shadow 400ms ease;
+  }
+
+  .product-showcase-row:hover .product-preview-frame {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(15,35,75,.12);
+  }
+
+  .product-showcase-row .btn {
+    transition: transform 300ms ease, box-shadow 300ms ease;
+  }
+
+  .product-showcase-row .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37,99,235,.18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-showcase-row,
+  .product-showcase-row .product-preview-frame,
+  .product-showcase-row .btn {
+    transition: none !important;
+  }
+
+  .product-showcase-row:hover,
+  .product-showcase-row:hover .product-preview-frame,
+  .product-showcase-row .btn:hover {
+    transform: none !important;
+  }
+}
+
+
+/* ==========================================
+   ENTERPRISE RELATIONSHIPS — PREMIUM EFFECTS
+========================================== */
+
+.org-row {
+  position: relative;
+  transition:
+    background-color 300ms ease,
+    transform 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.platform-chip {
+  transition:
+    transform 300ms ease,
+    border-color 300ms ease,
+    background-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.ecommerce-strip {
+  transition:
+    box-shadow 350ms ease,
+    border-color 350ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .org-row:hover {
+    transform: translateX(5px);
+    background-color: rgba(37, 99, 235, 0.045);
+    border-color: rgba(37, 99, 235, 0.25);
+    box-shadow: 0 5px 16px rgba(15, 35, 75, 0.045);
+  }
+
+  .org-row__logo {
+    transition: transform 300ms ease;
+  }
+
+  .org-row:hover .org-row__logo {
+    transform: scale(1.06);
+  }
+
+  .platform-chip:hover {
+    transform: translateY(-5px);
+    border-color: rgba(37, 99, 235, 0.45);
+    background-color: rgba(37, 99, 235, 0.045);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.09);
+  }
+
+  .ecommerce-strip:hover {
+    box-shadow: 0 12px 32px rgba(15, 35, 75, 0.07);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .org-row,
+  .org-row__logo,
+  .platform-chip,
+  .ecommerce-strip {
+    transition: none !important;
+  }
+
+  .org-row:hover,
+  .org-row:hover .org-row__logo,
+  .platform-chip:hover {
+    transform: none !important;
+  }
+}

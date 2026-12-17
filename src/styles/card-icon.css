@@ -1,0 +1,5 @@
+.card-icon { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; margin-bottom: 14px; border-radius: 12px; background: linear-gradient(135deg, var(--blue-600), #22c1ee); color: #fff; }
+
+/* keep each tick on the same line as its text */
+.service-detail-card__deliverables li { display: flex; align-items: flex-start; gap: 8px; }
+.service-detail-card__deliverables li svg { flex-shrink: 0; margin-top: 4px; }

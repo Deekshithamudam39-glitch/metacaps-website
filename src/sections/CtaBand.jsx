@@ -11,11 +11,10 @@ export default function CtaBand({ onOpenDrawer }) {
             Initiate Consultation
           </span>
           <h2 id="cta-band-heading" className="h2">
-            Ready to Architect Your Next Platform?
+            Discuss your project with us
           </h2>
           <p className="lead" style={{ color: 'var(--ink-on-dark-secondary)' }}>
-            Speak directly with our Hyderabad, Bengaluru, or Washington, D.C. teams for
-            architecture planning, timelines, and project scoping.
+            Tell us what you need. We will help you plan the scope and timeline.
           </p>
         </div>
 

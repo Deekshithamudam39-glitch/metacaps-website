@@ -1,3 +1,4 @@
+import CardIcon from '../components/CardIcon';
 import { useEffect, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
@@ -100,6 +101,7 @@ export default function ServicesPage({ onOpenDrawer }) {
                     </span>
                   </div>
 
+                  <CardIcon name={service.id} />
                   <h3 className="h3">{service.name}</h3>
                   <p style={{ color: 'var(--ink-secondary)', fontSize: '0.94rem' }}>
                     {service.shortDesc}

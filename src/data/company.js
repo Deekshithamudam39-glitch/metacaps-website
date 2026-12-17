@@ -13,11 +13,11 @@ export const COMPANY = {
   defaultWhatsappMessage:
     'Hello Meta Caps IT Solutions, I would like to discuss a project.',
   overview:
-    'Founded in 2021 by a core engineering team, Meta Caps IT Solutions operates across India and the United States—delivering 100+ software, web, AI, and digital growth solutions with reliability and speed.',
+    'Founded in 2021, Meta Caps IT Solutions has delivered 100+ software, web and digital marketing projects from India and the United States.',
   vision:
-    'To empower startups and global enterprises with intelligent, accessible software products and AI-first engineering that turn bold ideas into category-leading digital businesses.',
+    'To make useful, reliable software accessible to startups and enterprises.',
   mission:
-    'Deliver clean architecture, transparent timelines, and measurable business ROI across every web platform, mobile application, cloud deployment, and digital campaign we build.'
+    'We plan clearly, share progress often and support what we build.'
 };
 
 export function buildWhatsAppUrl(customMessage) {

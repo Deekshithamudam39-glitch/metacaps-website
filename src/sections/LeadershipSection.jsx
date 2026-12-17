@@ -1,3 +1,4 @@
+import CardIcon from '../components/CardIcon';
 import { MapPin } from 'lucide-react';
 import { LEADERSHIP } from '../data/careers';
 import SectionHeader from '../components/SectionHeader';
@@ -28,6 +29,7 @@ export default function LeadershipSection({ variant = 'navy' }) {
               </div>
 
               <div className="leader-card__body">
+                <CardIcon name={['operations', 'marketing', 'people'][idx]} />
                 <h3 className="h3">{leader.name}</h3>
                 <div className="leader-card__role">{leader.role}</div>
               </div>

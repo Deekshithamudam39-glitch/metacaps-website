@@ -16,8 +16,8 @@ export default function DeliveryProcessSection() {
         <SectionHeader
           headingId="delivery-heading"
           eyebrow="Engineering Methodology"
-          title="Our 6-Step Delivery Architecture"
-          lead="Transparent milestones, clean modular code, and rigorous security validation from initial discovery through post-launch operations."
+          title="How we deliver"
+          lead="Six steps, from first discussion to support after launch."
           action={
             <Link to="/about" className="btn btn--outline-light">
               <span>About Our Company</span>

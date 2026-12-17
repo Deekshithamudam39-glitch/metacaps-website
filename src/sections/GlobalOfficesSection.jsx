@@ -1,3 +1,4 @@
+import CardIcon from '../components/CardIcon';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, Copy, MapPin } from 'lucide-react';
@@ -56,6 +57,7 @@ export default function GlobalOfficesSection({ surface = 'surface' }) {
               </div>
 
               <div className="office-card__body">
+                <CardIcon name={office.id} />
                 <p className="office-card__address">{office.address}</p>
               </div>
 

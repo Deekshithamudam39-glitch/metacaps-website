@@ -46,18 +46,15 @@ export default function HeroSection({ onOpenDrawer }) {
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
           >
             <span className="eyebrow" style={{ color: '#60a5fa' }}>
-              AI-Powered Software &amp; Digital Transformation
+              IT services and software products
             </span>
 
             <h1 id="hero-heading" className="hero__headline">
-              Engineering the Future of{' '}
-              <span className="hero__title-accent">Smart Digital Products</span>
+              Software, cloud and AI solutions for your business
             </h1>
 
             <p className="hero__lead">
-              At Meta Caps IT Solutions, we build high-performance websites, AI automation systems,
-              mobile apps, and scalable cloud platforms that help ambitious businesses grow faster
-              globally.
+              We build websites, mobile apps, business systems and AI tools for companies in India and the United States.
             </p>
 
             <div className="hero__ctas">

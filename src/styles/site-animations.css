@@ -1,0 +1,8 @@
+.anim-wait { opacity: 0 !important; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__headline { animation: rise 1s .15s both; }
+  .hero__lead { animation: rise 1s .4s both; }
+  .hero__ctas { animation: rise 1s .65s both; }
+}
+@keyframes rise { from { opacity: 0; translate: 0 50px; } }

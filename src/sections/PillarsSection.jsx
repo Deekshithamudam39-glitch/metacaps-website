@@ -18,11 +18,10 @@ export default function PillarsSection() {
         <div className="capabilities-sticky">
           <span className="eyebrow">What We Build</span>
           <h2 id="pillars-heading" className="h2">
-            10 Core Practices Across Three Engineering Pillars
+            Our services
           </h2>
           <p className="lead">
-            From applied AI and full-stack cloud systems to enterprise ERP/CRM and digital growth,
-            every capability is built on clean, modular architecture.
+            Ten services in three areas: AI and data, web and cloud, and business systems and growth.
           </p>
 
           <div className="capabilities-visual">

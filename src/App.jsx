@@ -5,6 +5,9 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
 import QuickEnquiryDrawer from './components/QuickEnquiryDrawer';
+import { PageFade, ScrollProgress } from './components/Motion';
+import SiteAnimations from './components/SiteAnimations';
+import ChatBot from './components/ChatBot';
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
@@ -30,6 +33,8 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
+        <ScrollProgress />
+        <SiteAnimations />
 
         <a href="#main-content" className="skip-link">
           Skip to main content
@@ -37,6 +42,7 @@ export default function App() {
         <Header onOpenDrawer={openDrawer} />
 
         <main id="main-content">
+          <PageFade>
           <Routes>
             <Route path="/" element={<HomePage onOpenDrawer={openDrawer} />} />
             <Route path="/about" element={<AboutPage onOpenDrawer={openDrawer} />} />
@@ -45,9 +51,12 @@ export default function App() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
+          </PageFade>
         </main>
 
         <Footer onOpenDrawer={openDrawer} />
+
+        <ChatBot />
 
         <QuickEnquiryDrawer
           isOpen={drawerState.isOpen}
