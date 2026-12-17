@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { MotionConfig } from 'framer-motion';
-import TopBar from './components/TopBar';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -35,8 +34,6 @@ export default function App() {
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-
-        <TopBar />
         <Header onOpenDrawer={openDrawer} />
 
         <main id="main-content">

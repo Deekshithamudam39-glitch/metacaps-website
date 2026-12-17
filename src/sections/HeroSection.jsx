@@ -76,10 +76,8 @@ export default function HeroSection({ onOpenDrawer }) {
               </button>
             </div>
 
-            <a href={COMPANY.telHref} className="hero__phone-inline">
-              <Phone size={15} style={{ color: '#60a5fa' }} aria-hidden="true" />
-              <span>Toll Free Consultation: {COMPANY.phoneDisplay}</span>
-            </a>
+     
+             
           </motion.div>
 
           <motion.aside

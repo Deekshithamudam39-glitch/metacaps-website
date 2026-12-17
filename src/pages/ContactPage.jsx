@@ -60,9 +60,6 @@ export default function ContactPage() {
 
           <aside className="contact-sidebar" aria-label="Direct Contact Channels">
             <div className="channel-card">
-              <span className="mono-tag mono-tag--blue" style={{ alignSelf: 'flex-start' }}>
-                Toll-Free Support
-              </span>
               <h3 className="h3">Phone Consultation</h3>
               <p style={{ fontSize: '0.9rem', color: 'var(--ink-secondary)' }}>
                 Speak directly with our solutions desk for immediate project inquiries.

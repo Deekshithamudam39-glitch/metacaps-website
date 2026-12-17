@@ -2209,3 +2209,81 @@
     width: 100%;
   }
 }
+
+
+
+
+@media (max-width: 768px) {
+  .hero-stage__canvas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    gap: 12px;
+    height: auto;
+  }
+
+  .hero-stage__canvas .hero-node {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: 100%;
+  }
+
+  .hero-stage__core,
+  .hero-stage__svg,
+  .hero__img {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .site-header .brand-logo__sub {
+    display: none;
+  }
+}
+
+.organizations-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  border-top: 0;
+  background: transparent;
+}
+
+.organizations-ledger .org-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: center;
+  gap: 10px;
+  padding: 28px 16px;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+}
+
+.org-row__num {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .organizations-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.organizations-ledger .org-row__name {
+  width: 100%;
+}
+
+.organizations-ledger .org-row__name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 96px;
+}
+
+.organizations-ledger .org-row__logo {
+  width: 100%;
+  height: 100%;
+  max-width: 220px;
+  object-fit: contain;
+}

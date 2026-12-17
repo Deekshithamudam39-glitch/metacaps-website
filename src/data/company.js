@@ -59,23 +59,28 @@ export const OFFICES = [
     region: 'United States',
     address: '1901 Pennsylvania Avenue NW, Washington, D.C. 20006, United States'
   }
+
 ];
 
 export const ORGANIZATIONS = [
   {
     name: 'Randstad India',
-    descriptor: 'Workforce & Enterprise Staffing'
+    descriptor: 'Workforce & Enterprise Staffing',
+    logo: '/logos/randstad.png'
   },
   {
     name: 'Tech Mahindra',
-    descriptor: 'Enterprise Technology Services'
+    descriptor: 'Enterprise Technology Services',
+    logo: '/logos/techmahindra.png'
   },
   {
     name: 'GlobalLogic',
-    descriptor: 'Digital Product Engineering'
+    descriptor: 'Digital Product Engineering',
+    logo: '/logos/globallogic.png'
   },
   {
     name: 'Philips',
-    descriptor: 'Global Health & Innovation'
+    descriptor: 'Global Health & Innovation',
+    logo: '/logos/philips.png'
   }
 ];

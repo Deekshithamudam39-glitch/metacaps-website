@@ -19,7 +19,13 @@ export default function OrganizationsSection() {
             {ORGANIZATIONS.map((org, idx) => (
               <div key={org.name} className="org-row">
                 <span className="org-row__num">0{idx + 1}</span>
-                <span className="org-row__name">{org.name}</span>
+                <span className="org-row__name">
+           {org.logo ? (
+            <img src={org.logo} alt={org.name} className="org-row__logo" />
+                 ) : (
+            org.name
+            )}
+             </span>
                 <span className="org-row__descriptor">{org.descriptor}</span>
               </div>
             ))}
